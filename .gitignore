@@ -1,0 +1,13 @@
+# python
+__pycache__/
+*.pyc
+
+# environment
+venv/
+.env
+
+# cache
+.cache/
+
+# system
+.DS_Store
